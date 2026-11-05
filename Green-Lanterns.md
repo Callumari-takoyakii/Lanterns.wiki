@@ -8,7 +8,8 @@
 You're able to fly using your power ring, as can every other lantern across the emotional spectrum.
 
 ### Regeneration:
-You regenerate 1 heart every 3 seconds passively. You do not regenerate when under a Black Lantern status effect.
+You regenerate 1 heart every 3 seconds passively.
+- You do not regenerate when under a Black Lantern status effect.
 - You regenerate two times as slowly when afflicted with an Orange Lantern status effect, like Avarice.
 - You do not regenerate when afflicted with the Red Lantern's Bleed effect.
 
