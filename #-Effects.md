@@ -7,7 +7,7 @@ Prevents the user from being killed fully, leaving them on half-a-heart for a li
 
 ## Orange
 
-### Possession (OtherS)
+### Possession (Others)
 The affected deals 10% less damage toward you (The Orange Lantern) while also giving you increased strength and meter replenishment when they're nearby.
 - Stackable
 - If the affected is part of a Lantern Corps. that is not Orange, their ring's battery drains slowly over time.
