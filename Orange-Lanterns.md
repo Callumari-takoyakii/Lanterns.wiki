@@ -75,6 +75,3 @@ The upgraded version of your Zombified Piglin construct. Create a Piglin Brute t
 - Requires you to unlock with a Soul of Brutus, which is obtained by killing a piglin brute with your Chains of Avarice.
 - First two hits have a 25% chance to inflict Possession while the third has a 40% chance. The final hit will always inflict Avarice on entities with Possession.
 - Each successful hit has a 10% chance to put 15-22 gold nuggets straight into your inventory, as well as a 4% chance for 1-2 gold ingots and a 2% chance for a gold block.
-
-### 5. Construct Army: Iron Golem
-Call forth an Iron Golem construct that deals aoe damage to nearby entities. It creates a small aoe on summon and inflicts Possession on any nearby mobs it would typically attack, like Zombies. After a second, it slams the ground, causing a shockwave.
